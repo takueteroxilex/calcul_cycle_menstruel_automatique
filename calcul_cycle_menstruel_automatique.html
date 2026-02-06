@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>calcul du cycle menstruel automatiquement</title>
+    <style>
+        body{font-family: Arial, sans-serif;
+        background: #d639bc;
+        padding: 20px;}
+        .box{ 
+        max-width: 400px;
+        background: rgb(165, 207, 241);
+        padding: 20px;
+        border-radius: 10px;
+        margin:auto ;
+        }
+        input, button{
+            width: 100%;
+            padding: 10%;
+            margin-top: 10px;
+        }
+        input{background-color: aquamarine;}
+        button{
+            background: #e91e63;
+            color: white;
+            border:none;
+            cursor: pointer;
+        }
+        .result{
+            margin-top: 15px;
+            background: #fce4ec;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        b{
+            background-color: #fce4ec;
+            border-radius: 15%;
+        }
+        p{
+            background-color: aqua;
+            border-radius: 20%;
+        }
+        header{
+        text-align: center;
+        margin-bottom: 20px;
+        }
+        .logo{ width: 120px; 
+        display: block;
+        margin: auto;
+        border-radius: 100%;
+        }
+        .bran{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;}
+        pp{font-family: 'Courier New', Courier, monospace;
+        font-style: oblique;
+        font-display: auto;
+        color: pink;}
+
+
+    </style>
+</head>
+<body>
+    <header><div class="bran"><img src="logo.png" alt="logo" class="logo"> 
+    <h1 class="pp"> CALCUL CYCLE MENSTRUEL</h1></div></header>
+    <div class="box">
+        <h2> CALCUL CYCLE MENSTRUEL</h2>
+        <label>CYCLE DE COMBIEN DE JOUR:</label><input type="number" id="cycleLength" placeholder="EXemple: 28">
+        <label>Date du 1er jour des dernier règle:</label><input type="date" id="lastperiod" placeholder="EXemple: 24/05/2003">
+        <button onclick="calculer()">CALCULER</button>
+        <div class="result" id="result"></div>
+
+    </div>
+    <script src="scripts.js"> </script>
+</body>
+</html>
